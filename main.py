@@ -39,9 +39,9 @@ WHATSAPP_DISTRIBUTION_LIST = [
     "919393974924@c.us",
     "918008415368@c.us",
     "919160533864@c.us",
-    "919424704533@c.us,
-    "919827387791@c.us,
-    "919119124800@c.us
+    "919424704533@c.us",
+    "919827387791@c.us",
+    "919119124800@c.us"
 ]
 
 # Debug logs to verify initialization settings upon boot
